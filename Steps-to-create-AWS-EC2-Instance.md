@@ -1,5 +1,7 @@
 Creating EC2 instance:
 
+https://www.youtube.com/watch?v=ObMNQ9Li2yA (from 13:10)
+
 > Go to AWS Management Console. Under services, Click on EC2.
 > Click "Launch Instances". 
 
