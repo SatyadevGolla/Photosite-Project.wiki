@@ -2,6 +2,8 @@
 > Once the Docker is installed and running successfully in your machine, Create a docker file.
 Please follow the following steps to push an image to Docker Hub:
 
+URL: https://www.youtube.com/watch?v=ObMNQ9Li2yA (from 08:31)
+
 ### Build a tag:
 1. docker build -t satyadevgolla/photosite:2.0 .
 ![](https://github.com/SatyadevGolla/Photosite-Project/blob/main/Wiki_Images/Docker/Docker%20Build%20Tag.png)
