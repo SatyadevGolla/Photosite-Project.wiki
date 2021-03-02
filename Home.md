@@ -8,7 +8,7 @@ http://127.0.0.1:3000/user/index
 
 URL: YouTube video of the demonstration of Ruby on Rails project.
 
-https://youtu.be/ObMNQ9Li2yA
+https://www.youtube.com/watch?v=ObMNQ9Li2yA
 
 For creation of Docker image: Please refer from in the YouTube video mentioned above.
 
